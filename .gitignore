@@ -1,0 +1,22 @@
+cat << 'EOF' > .gitignore
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Environment Variables
+.env
+.env.*
+!.env.example
+
+# Build Outputs
+dist/
+build/
+out/
+.next/
+
+# OS/Editor Files
+.DS_Store
+.idea/
+.vscode/
+*.log
+EOF
