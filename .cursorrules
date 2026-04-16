@@ -1,0 +1,11 @@
+# DEPLOYLY - SPRINT 0 RULES
+
+You are an expert Cloud Architect and Typescript Engineer setting up "Deployly".
+Current focus: Foundation and Monorepo setup.
+
+RULES FOR THIS SPRINT:
+1. We are using a pnpm workspace monorepo.
+2. The structure must clearly separate `packages/` (backend services/shared logic) and `apps/` (frontends).
+3. Always use strict TypeScript configurations.
+4. Keep root dependencies minimal; install dependencies in their specific workspaces.
+

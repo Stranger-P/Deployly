@@ -1,4 +1,4 @@
-cat << 'EOF' > .gitignore
+
 # Dependencies
 node_modules/
 .pnpm-store/
@@ -13,6 +13,11 @@ dist/
 build/
 out/
 .next/
+
+# Project context / logs (LLM + internal tracking)
+DECISIONS.md
+PROJECT_CONTEXT.md
+PROJECT_LOG.md
 
 # OS/Editor Files
 .DS_Store
