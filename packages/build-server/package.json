@@ -1,0 +1,19 @@
+{
+  "name": "build-server",
+  "version": "1.0.0",
+  "main": "dist/script.js",
+  "scripts": {
+    "build": "tsc"
+  },
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.1030.0",
+    "ioredis": "^5.10.1",
+    "mime-types": "^2.1.35",
+    "p-limit": "^3.1.0"
+  },
+  "devDependencies": {
+    "@types/mime-types": "^2.1.4",
+    "@types/node": "^18.0.0",
+    "typescript": "^5.0.0"
+  }
+}
